@@ -2,25 +2,13 @@
 <html lang="en">
 
 <head>
-  <!-- ==========================================================================
-       STAGING: Google Tag Manager is DISABLED. Restore this block for production.
-
-  <script>(function (w, d, s, l, i) {
-      w[l] = w[l] || []; w[l].push({
-        'gtm.start':
-          new Date().getTime(), event: 'gtm.js'
-      }); var f = d.getElementsByTagName(s)[0],
-        j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
-          'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
-    })(window, document, 'script', 'dataLayer', 'GTM-KGSBLMTC');</script>
-
-       ========================================================================== -->
+  <!-- STAGING: Google Tag Manager removed (live loads GTM-KGSBLMTC here). -->
   <meta charset="UTF-8">
-  <!-- STAGING ONLY: remove both lines below before deploying to production. -->
+  <!-- STAGING ONLY: never deploy these two lines. -->
   <meta name="robots" content="noindex, nofollow">
   <meta name="googlebot" content="noindex, nofollow">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>[STAGING] Bathroom Renovation London | A&G Renovations (Est. 2014)</title>
+  <title>Bathroom Renovation London | A&G Renovations (Est. 2014)</title>
   <meta name="description"
     content="London's trusted bathroom renovation specialists since 2014. In-house team, dedicated project coordinator, 12-month guarantee. Free site visit from one of our estimators.">
   <!-- PERF: hero photo (the LCP element) and the DM Sans font are requested
@@ -56,23 +44,12 @@
   </style>
   <link rel="stylesheet" href="dist/output.css?v=6">
 
-  <!-- ==========================================================================
-       STAGING: GA4 + Google Ads are DISABLED so test traffic and test form
-       submissions do not pollute reporting. Restore for production.
+  <!-- STAGING: Microsoft Clarity removed (live loads project z7a9bycib9 here). -->
 
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JP1K1CL1BF"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag() { dataLayer.push(arguments); }
-    gtag('js', new Date());
-    gtag('config', 'G-JP1K1CL1BF');
-    gtag('config', 'AW-17907613995');
-  </script>
-
-       NOTE FOR PRODUCTION: GTM (GTM-KGSBLMTC) and gtag both load GA4 for
-       G-JP1K1CL1BF. Confirm GTM is not also firing GA4 for that property or
-       sessions are counted twice.
-       ========================================================================== -->
+  <!-- STAGING: gtag.js removed (live loads G-JP1K1CL1BF and AW-17907613995 here). -->
+  <!-- NOTE: GTM (GTM-KGSBLMTC) and gtag both load GA4 for G-JP1K1CL1BF.
+       If the GTM container ALSO has a GA4 config tag for that property,
+       sessions and events are counted twice. Worth checking in GTM. -->
 
   <!-- Click-to-call: the old gtag_report_conversion() helper has been removed.
        It fired label xWGaCOar7rAcEKuCgttC on every tel: click while the
@@ -171,6 +148,14 @@
     },
     {
       "@type": "Question",
+      "name": "Do you come back after the job is finished?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Six months after completion, we contact you to book an inspection visit, to check everything is as it should be. It's included on every project, alongside your 12-month labour guarantee."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "Do you use subcontractors or your own team?",
       "acceptedAnswer": {
         "@type": "Answer",
@@ -204,19 +189,6 @@
   ]
 }
 </script>
-  <!-- ==========================================================================
-       STAGING: Microsoft Clarity is DISABLED so test sessions are not recorded
-       against the live project. Restore for production.
-
-  <script type="text/javascript">
-    (function (c, l, a, r, i, t, y) {
-      c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments) };
-      t = l.createElement(r); t.async = 1; t.src = "https://www.clarity.ms/tag/" + i;
-      y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
-    })(window, document, "clarity", "script", "z7a9bycib9");
-  </script>
-
-       ========================================================================== -->
 
   <!-- Mobile refinements: loaded after dist/output.css so it wins the cascade -->
   <style>
@@ -247,13 +219,18 @@
     @media (max-width: 640px) {
 
       /* Headings on mobile: prevent overflow, awkward line-breaks, and distortion */
-      h1, [style*="clamp(46px"] {
+      h1,
+      [style*="clamp(46px"] {
         font-size: clamp(32px, 8vw, 42px) !important;
         line-height: 1.15 !important;
         word-wrap: break-word;
       }
 
-      h2, .gal-title, .tsm-title, [style*="clamp(34px"], [style*="clamp(40px"] {
+      h2,
+      .gal-title,
+      .tsm-title,
+      [style*="clamp(34px"],
+      [style*="clamp(40px"] {
         font-size: clamp(26px, 6.5vw, 32px) !important;
         line-height: 1.2 !important;
         word-wrap: break-word;
@@ -398,25 +375,34 @@
        button escaped the 70px bar. Everything below scales the bar down and
        lets it grow in height rather than overflow. */
     @media (max-width: 767px) {
-      #nav > div { padding-left: 16px !important; padding-right: 16px !important; }
+      #nav>div {
+        padding-left: 16px !important;
+        padding-right: 16px !important;
+      }
 
-      #nav > div > div {
+      #nav>div>div {
         height: auto !important;
         min-height: 58px;
         padding: 9px 0;
         gap: 10px;
       }
 
-      #nav a[href="#"] { gap: 9px !important; min-width: 0; }
-      #nav a[href="#"] img { height: 32px !important; }
+      #nav a[href="#"] {
+        gap: 9px !important;
+        min-width: 0;
+      }
 
-      #nav a[href="#"] > div > div:first-child {
+      #nav a[href="#"] img {
+        height: 32px !important;
+      }
+
+      #nav a[href="#"]>div>div:first-child {
         font-size: 15px !important;
         line-height: 1.2 !important;
         white-space: nowrap;
       }
 
-      #nav a[href="#"] > div > div:last-child {
+      #nav a[href="#"]>div>div:last-child {
         font-size: 9.5px !important;
         letter-spacing: 1px !important;
         white-space: nowrap;
@@ -430,17 +416,24 @@
       }
 
       /* Hero clears the shorter bar */
-      #ag-hero { padding-top: 86px !important; }
+      #ag-hero {
+        padding-top: 86px !important;
+      }
     }
 
     /* Very narrow phones */
     @media (max-width: 380px) {
 
-      h1, [style*="clamp(46px"] {
+      h1,
+      [style*="clamp(46px"] {
         font-size: 28px !important;
       }
 
-      h2, .gal-title, .tsm-title, [style*="clamp(34px"], [style*="clamp(40px"] {
+      h2,
+      .gal-title,
+      .tsm-title,
+      [style*="clamp(34px"],
+      [style*="clamp(40px"] {
         font-size: 24px !important;
       }
 
@@ -456,9 +449,17 @@
         font-size: 13px !important;
       }
 
-      #nav a[href="#"] > div > div:first-child { font-size: 14px !important; }
-      #nav a[href="#"] > div > div:last-child { font-size: 9px !important; }
-      #nav a[href="#"] img { height: 28px !important; }
+      #nav a[href="#"]>div>div:first-child {
+        font-size: 14px !important;
+      }
+
+      #nav a[href="#"]>div>div:last-child {
+        font-size: 9px !important;
+      }
+
+      #nav a[href="#"] img {
+        height: 28px !important;
+      }
     }
   </style>
 
@@ -481,7 +482,8 @@
 <body class="min-h-screen bg-white">
 
   <!-- NAV -->
-  <nav id="nav" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-[#faf8f4] border-b border-[#e0ded4]">
+  <nav id="nav"
+    class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-[#faf8f4] border-b border-[#e0ded4]">
     <div class="max-w-[1120px] mx-auto px-6">
       <div class="flex items-center justify-between h-[70px]">
         <a href="#" class="flex items-center gap-3">
@@ -513,7 +515,12 @@
 
   <!-- HERO -->
   <style>
-    #ag-hero, #ag-hero * { box-sizing: border-box; margin: 0; padding: 0; }
+    #ag-hero,
+    #ag-hero * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
     #ag-hero {
       --h-ink: #1c2b26;
@@ -531,9 +538,19 @@
       overflow: hidden;
     }
 
-    #ag-hero a { text-decoration: none; color: inherit; }
-    #ag-hero ul { list-style: none; }
-    #ag-hero img { max-width: 100%; display: block; }
+    #ag-hero a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    #ag-hero ul {
+      list-style: none;
+    }
+
+    #ag-hero img {
+      max-width: 100%;
+      display: block;
+    }
 
     #ag-hero .h-inner {
       max-width: 1120px;
@@ -569,7 +586,8 @@
 
     #ag-hero .h-kicker::before {
       content: '';
-      width: 7px; height: 7px;
+      width: 7px;
+      height: 7px;
       border-radius: 50%;
       background: var(--h-green);
       flex-shrink: 0;
@@ -625,34 +643,61 @@
       box-shadow: 0 8px 28px rgba(45, 106, 79, 0.3);
     }
 
-    #ag-hero .h-call { display: flex; align-items: center; gap: 12px; }
+    #ag-hero .h-call {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
 
     #ag-hero .h-call-icon {
-      width: 46px; height: 46px;
+      width: 46px;
+      height: 46px;
       border-radius: 50%;
       background: var(--h-tint);
-      display: flex; align-items: center; justify-content: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
       flex-shrink: 0;
       color: var(--h-green-dark);
     }
 
-    #ag-hero .h-call-label { font-size: 18px; color: var(--h-grey); line-height: 1.3; }
-    #ag-hero .h-call-number { font-size: 21px; font-weight: 700; }
+    #ag-hero .h-call-label {
+      font-size: 18px;
+      color: var(--h-grey);
+      line-height: 1.3;
+    }
+
+    #ag-hero .h-call-number {
+      font-size: 21px;
+      font-weight: 700;
+    }
 
     #ag-hero .h-checks {
-      display: flex; flex-wrap: wrap;
+      display: flex;
+      flex-wrap: wrap;
       gap: 12px 26px;
       margin-bottom: 26px;
     }
 
     #ag-hero .h-checks li {
-      display: flex; align-items: center; gap: 8px;
-      font-size: 19px; font-weight: 500;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 19px;
+      font-weight: 500;
     }
 
-    #ag-hero .h-checks svg { width: 18px; height: 18px; color: var(--h-green); flex-shrink: 0; }
+    #ag-hero .h-checks svg {
+      width: 18px;
+      height: 18px;
+      color: var(--h-green);
+      flex-shrink: 0;
+    }
 
-    #ag-hero .h-divider { border-top: 1px solid var(--h-line); margin-bottom: 24px; }
+    #ag-hero .h-divider {
+      border-top: 1px solid var(--h-line);
+      margin-bottom: 24px;
+    }
 
     #ag-hero .h-trust {
       display: grid;
@@ -660,16 +705,48 @@
       gap: 18px 24px;
     }
 
-    #ag-hero .h-trust-item { display: flex; align-items: flex-start; gap: 11px; }
-    #ag-hero .h-trust-item > svg { width: 22px; height: 22px; color: var(--h-green); flex-shrink: 0; margin-top: 2px; }
-    #ag-hero .h-trust-item strong { display: block; font-size: 19px; font-weight: 700; line-height: 1.3; }
-    #ag-hero .h-trust-item span { font-size: 17px; color: var(--h-grey); }
+    #ag-hero .h-trust-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 11px;
+    }
 
-    #ag-hero .h-stars { display: flex; gap: 2px; margin-bottom: 3px; }
-    #ag-hero .h-stars svg { width: 16px; height: 16px; color: #2a9d5c; }
+    #ag-hero .h-trust-item>svg {
+      width: 22px;
+      height: 22px;
+      color: var(--h-green);
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    #ag-hero .h-trust-item strong {
+      display: block;
+      font-size: 19px;
+      font-weight: 700;
+      line-height: 1.3;
+    }
+
+    #ag-hero .h-trust-item span {
+      font-size: 17px;
+      color: var(--h-grey);
+    }
+
+    #ag-hero .h-stars {
+      display: flex;
+      gap: 2px;
+      margin-bottom: 3px;
+    }
+
+    #ag-hero .h-stars svg {
+      width: 16px;
+      height: 16px;
+      color: #2a9d5c;
+    }
 
     /* media column */
-    #ag-hero .h-media { position: relative; }
+    #ag-hero .h-media {
+      position: relative;
+    }
 
     /* The disc was 78% of the column and sat entirely behind a photo that
        fills 100% of it, so almost none of it was visible. Now it is wider than
@@ -677,15 +754,16 @@
     #ag-hero .h-glow {
       position: absolute;
       z-index: 0;
-      top: 47%; left: 56%;
+      top: 47%;
+      left: 56%;
       width: 124%;
       aspect-ratio: 1;
       transform: translate(-50%, -50%);
       background: radial-gradient(circle,
-        #d6ebe0 0%,
-        #e4f2ea 52%,
-        rgba(228, 242, 234, 0.55) 72%,
-        rgba(228, 242, 234, 0) 78%);
+          #d6ebe0 0%,
+          #e4f2ea 52%,
+          rgba(228, 242, 234, 0.55) 72%,
+          rgba(228, 242, 234, 0) 78%);
       border-radius: 50%;
       pointer-events: none;
     }
@@ -693,7 +771,8 @@
     #ag-hero .h-ring {
       position: absolute;
       z-index: 0;
-      top: 47%; left: 56%;
+      top: 47%;
+      left: 56%;
       width: 108%;
       aspect-ratio: 1;
       transform: translate(-50%, -50%);
@@ -719,7 +798,11 @@
       box-shadow: 0 24px 60px -20px rgba(28, 43, 38, 0.26);
     }
 
-    #ag-hero .h-photo img { width: 100%; height: 100%; object-fit: cover; }
+    #ag-hero .h-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
 
     #ag-hero .h-card {
       position: absolute;
@@ -731,43 +814,91 @@
     }
 
     #ag-hero .h-quote {
-      top: -6%; right: -5%;
+      top: -6%;
+      right: -5%;
       max-width: 262px;
-      display: flex; gap: 11px; align-items: flex-start;
+      display: flex;
+      gap: 11px;
+      align-items: flex-start;
     }
 
     #ag-hero .h-avatar {
-      width: 40px; height: 40px;
+      width: 40px;
+      height: 40px;
       border-radius: 50%;
       background: var(--h-green-dark);
       color: #ffffff;
-      font-size: 15px; font-weight: 700;
-      display: flex; align-items: center; justify-content: center;
+      font-size: 15px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
       flex-shrink: 0;
     }
 
-    #ag-hero .h-quote p { font-size: 17px; font-weight: 600; line-height: 1.4; margin-bottom: 6px; }
-    #ag-hero .h-quote-meta { font-size: 15px; color: var(--h-grey); }
-    #ag-hero .h-quote .h-stars svg { width: 13px; height: 13px; }
+    #ag-hero .h-quote p {
+      font-size: 17px;
+      font-weight: 600;
+      line-height: 1.4;
+      margin-bottom: 6px;
+    }
+
+    #ag-hero .h-quote-meta {
+      font-size: 15px;
+      color: var(--h-grey);
+    }
+
+    #ag-hero .h-quote .h-stars svg {
+      width: 13px;
+      height: 13px;
+    }
 
     #ag-hero .h-project {
-      bottom: -7%; right: 8%;
-      display: flex; align-items: center; gap: 13px;
+      bottom: -7%;
+      right: 8%;
+      display: flex;
+      align-items: center;
+      gap: 13px;
     }
 
     #ag-hero .h-project-thumb {
-      width: 46px; height: 46px;
-      border-radius: 9px; overflow: hidden; flex-shrink: 0;
+      width: 46px;
+      height: 46px;
+      border-radius: 9px;
+      overflow: hidden;
+      flex-shrink: 0;
     }
 
-    #ag-hero .h-project-thumb img { width: 100%; height: 100%; object-fit: cover; }
-    #ag-hero .h-project-label { font-size: 15px; color: var(--h-grey); margin-bottom: 2px; }
-    #ag-hero .h-project-title { font-size: 17px; font-weight: 700; display: flex; align-items: center; gap: 7px; }
-    #ag-hero .h-project-title svg { width: 14px; height: 14px; color: var(--h-green); }
+    #ag-hero .h-project-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    #ag-hero .h-project-label {
+      font-size: 15px;
+      color: var(--h-grey);
+      margin-bottom: 2px;
+    }
+
+    #ag-hero .h-project-title {
+      font-size: 17px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    #ag-hero .h-project-title svg {
+      width: 14px;
+      height: 14px;
+      color: var(--h-green);
+    }
 
     #ag-hero .h-scribble {
       position: absolute;
-      bottom: -18%; right: -1%;
+      bottom: -18%;
+      right: -1%;
       z-index: 2;
       font-style: italic;
       font-size: 16px;
@@ -777,25 +908,74 @@
     }
 
     @media (max-width: 900px) {
-      #ag-hero { padding: 92px 24px 56px; }
-      #ag-hero .h-inner { grid-template-columns: 1fr; gap: 36px; }
+      #ag-hero {
+        padding: 92px 24px 56px;
+      }
+
+      #ag-hero .h-inner {
+        grid-template-columns: 1fr;
+        gap: 36px;
+      }
+
       /* Keep the halo tight to the photo once stacked, or it bleeds into
          the copy below. */
-      #ag-hero .h-glow { width: 104%; top: 50%; left: 50%; }
-      #ag-hero .h-ring { width: 96%; top: 50%; left: 50%; }
-      #ag-hero .h-media { order: -1; }
-      #ag-hero .h-quote { top: 12px; right: 12px; max-width: 232px; }
-      #ag-hero .h-project { bottom: 12px; right: 12px; }
-      #ag-hero .h-scribble { display: none; }
+      #ag-hero .h-glow {
+        width: 104%;
+        top: 50%;
+        left: 50%;
+      }
+
+      #ag-hero .h-ring {
+        width: 96%;
+        top: 50%;
+        left: 50%;
+      }
+
+      #ag-hero .h-media {
+        order: -1;
+      }
+
+      #ag-hero .h-quote {
+        top: 12px;
+        right: 12px;
+        max-width: 232px;
+      }
+
+      #ag-hero .h-project {
+        bottom: 12px;
+        right: 12px;
+      }
+
+      #ag-hero .h-scribble {
+        display: none;
+      }
     }
 
     @media (max-width: 560px) {
-      #ag-hero .h-quote { display: none; }
-      #ag-hero .h-project-thumb { display: none; }
-      #ag-hero .h-project { padding: 10px 13px; }
-      #ag-hero .h-trust { gap: 16px 14px; }
-      #ag-hero .h-btn { width: 100%; justify-content: center; }
-      #ag-hero .h-cta-row { gap: 16px; }
+      #ag-hero .h-quote {
+        display: none;
+      }
+
+      #ag-hero .h-project-thumb {
+        display: none;
+      }
+
+      #ag-hero .h-project {
+        padding: 10px 13px;
+      }
+
+      #ag-hero .h-trust {
+        gap: 16px 14px;
+      }
+
+      #ag-hero .h-btn {
+        width: 100%;
+        justify-content: center;
+      }
+
+      #ag-hero .h-cta-row {
+        gap: 16px;
+      }
     }
   </style>
 
@@ -871,11 +1051,21 @@
           <div class="h-trust-item">
             <div>
               <div class="h-stars">
-                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
-                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
-                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
-                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
-                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z" />
+                </svg>
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z" />
+                </svg>
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z" />
+                </svg>
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z" />
+                </svg>
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z" />
+                </svg>
               </div>
               <strong>5.0 on Google</strong>
               <span>62 reviews</span>
@@ -899,7 +1089,7 @@
             </svg>
             <div>
               <strong>12-Month Guarantee</strong>
-              <span>All labour warranted</span>
+              <span>Plus a 6-month inspection visit</span>
             </div>
           </div>
 
@@ -933,11 +1123,21 @@
           <span class="h-avatar" aria-hidden="true">IT</span>
           <div>
             <div class="h-stars">
-              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
-              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
-              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
-              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
-              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z" />
+              </svg>
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z" />
+              </svg>
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z" />
+              </svg>
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z" />
+              </svg>
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z" />
+              </svg>
             </div>
             <p>&ldquo;Very well organised from start to finish. The installer did a great job.&rdquo;</p>
             <div class="h-quote-meta">Ian Thomas Day &middot; Google Review</div>
@@ -1198,7 +1398,7 @@
               <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="m3.5 9.5 3.5 3.5 7.5-8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Fitted by our own in-house bathroom fitters</li>
               <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="m3.5 9.5 3.5 3.5 7.5-8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Plumbing, NICEIC certified electricians and Gas Safe engineers through certified partners, scheduled by us</li>
               <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="m3.5 9.5 3.5 3.5 7.5-8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>A project coordinator and a WhatsApp group from day one</li>
-              <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="m3.5 9.5 3.5 3.5 7.5-8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>One 12-month labour guarantee on the finished work</li>
+              <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="m3.5 9.5 3.5 3.5 7.5-8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>One 12-month labour guarantee and a 6-month inspection visit on the finished work</li>
             </ul>
           </div>
         </div>
@@ -1324,10 +1524,10 @@
           class="bg-[#faf8f4] rounded-2xl p-10 relative overflow-hidden transition-all hover:-translate-y-1 hover:shadow-[0_20px_56px_rgba(0,0,0,0.07)]">
           <div class="absolute bottom-0 left-0 right-0 h-[3px] bg-[#2d6a4f]"></div>
           <div class="text-[72px] font-semibold leading-none mb-4 tracking-tight opacity-[0.15] text-[#2d6a4f]">03</div>
-          <h3 class="text-[25px] font-semibold mb-3 text-[#1c2b26]">12-Month Labour Guarantee</h3>
+          <h3 class="text-[25px] font-semibold mb-3 text-[#1c2b26]">12-Month Guarantee + 6-Month Inspection</h3>
           <p class="text-[22px] text-[#47524d] leading-relaxed">All workmanship is covered for a full year as standard,
             backed by &pound;5M public liability insurance. If anything falls short of your expectations, we return and
-            fix it at no cost to you. That's our promise in writing.</p>
+            fix it at no cost to you. That's our promise in writing. Six months after completion, we contact you to book an inspection visit, to check everything is as it should be.</p>
         </div>
         <div
           class="bg-[#faf8f4] rounded-2xl p-10 relative overflow-hidden transition-all hover:-translate-y-1 hover:shadow-[0_20px_56px_rgba(0,0,0,0.07)]">
@@ -1417,7 +1617,8 @@
             <li class="flex items-start gap-2.5 text-[22px] text-white font-semibold"><span
                 class="text-[#95d5b2] font-bold flex-shrink-0 mt-0.5">✦</span>Walk-in shower / wet room system</li>
             <li class="flex items-start gap-2.5 text-[22px] text-white font-semibold"><span
-                class="text-[#95d5b2] font-bold flex-shrink-0 mt-0.5">✦</span>Underfloor heating (inc. Warmup system)</li>
+                class="text-[#95d5b2] font-bold flex-shrink-0 mt-0.5">✦</span>Underfloor heating (inc. Warmup system)
+            </li>
             <li class="flex items-start gap-2.5 text-[22px] text-white font-semibold"><span
                 class="text-[#95d5b2] font-bold flex-shrink-0 mt-0.5">✦</span>Built-in shower niche</li>
             <li class="flex items-start gap-2.5 text-[22px] text-white font-semibold"><span
@@ -1600,19 +1801,6 @@
       }
     }
 
-    #gal-section .gal-count {
-      position: absolute;
-      bottom: 12px;
-      left: 12px;
-      z-index: 2;
-      background: rgba(20, 38, 30, 0.82);
-      color: rgba(255, 255, 255, 0.9);
-      font-size: 16px;
-      font-weight: 600;
-      letter-spacing: 0.5px;
-      padding: 6px 12px;
-      border-radius: 6px;
-    }
 
     #gal-section .gal-overlay {
       position: absolute;
@@ -1786,11 +1974,10 @@
           data-set="images/new-bathroom/full/Project-01-bathroom-01-image-01.webp,images/new-bathroom/full/Project-01-bathroom-01-image-02.webp,images/new-bathroom/full/Project-01-bathroom-01-image-03.webp,images/new-bathroom/full/Project-01-bathroom-01-image-04.webp,images/new-bathroom/full/Project-01-bathroom-01-image-05.webp"
           data-label="Bathroom renovation in Aldersbrook">
           <img src="images/new-bathroom/low/Project-01-bathroom-01-image-01.webp"
-            alt="Bathroom renovation completed by A&amp;G Renovations in Aldersbrook, London" class="gal-img" loading="lazy"
-            decoding="async" width="800" height="600">
-          <div class="gal-count">5 photos</div>
+            alt="Bathroom renovation completed by A&amp;G Renovations in Aldersbrook, London" class="gal-img"
+            loading="lazy" decoding="async" width="800" height="600">
           <div class="gal-overlay"><span>View Project</span></div>
-        
+
           <div class="gal-place">Aldersbrook</div>
         </div>
 
@@ -1798,11 +1985,10 @@
           data-set="images/new-bathroom/full/Project-02-bathroom-01-image-01.webp,images/new-bathroom/full/Project-02-bathroom-01-image-02.webp,images/new-bathroom/full/Project-02-bathroom-02-image-01.webp"
           data-label="Bathroom renovation in Little Venice">
           <img src="images/new-bathroom/low/Project-02-bathroom-01-image-01.webp"
-            alt="Bathroom renovation completed by A&amp;G Renovations in Little Venice, London" class="gal-img" loading="lazy"
-            decoding="async" width="533" height="800">
-          <div class="gal-count">3 photos</div>
+            alt="Bathroom renovation completed by A&amp;G Renovations in Little Venice, London" class="gal-img"
+            loading="lazy" decoding="async" width="533" height="800">
           <div class="gal-overlay"><span>View Project</span></div>
-        
+
           <div class="gal-place">Little Venice</div>
         </div>
 
@@ -1810,31 +1996,30 @@
           data-set="images/new-bathroom/full/Project-03-bathroom-01-image-01.webp,images/new-bathroom/full/Project-03-bathroom-01-image-02.webp"
           data-label="Bathroom renovation in Canning Town">
           <img src="images/new-bathroom/low/Project-03-bathroom-01-image-01.webp"
-            alt="Bathroom renovation completed by A&amp;G Renovations in Canning Town, London" class="gal-img" loading="lazy"
-            decoding="async" width="600" height="800">
-          <div class="gal-count">2 photos</div>
+            alt="Bathroom renovation completed by A&amp;G Renovations in Canning Town, London" class="gal-img"
+            loading="lazy" decoding="async" width="600" height="800">
           <div class="gal-overlay"><span>View Project</span></div>
-        
+
           <div class="gal-place">Canning Town</div>
         </div>
 
         <div class="gal-tile" data-set="images/new-bathroom/full/Project-04-bathroom-01-image-01.webp"
           data-label="Bathroom renovation in Marylebone">
           <img src="images/new-bathroom/low/Project-04-bathroom-01-image-01.webp"
-            alt="Bathroom renovation completed by A&amp;G Renovations in Marylebone, London" class="gal-img" loading="lazy"
-            decoding="async" width="600" height="800">
+            alt="Bathroom renovation completed by A&amp;G Renovations in Marylebone, London" class="gal-img"
+            loading="lazy" decoding="async" width="600" height="800">
           <div class="gal-overlay"><span>View Project</span></div>
-        
+
           <div class="gal-place">Marylebone</div>
         </div>
 
         <div class="gal-tile" data-set="images/new-bathroom/full/Project-05-bathroom-01-image-01.webp"
           data-label="Bathroom renovation in Myatt's Fields">
           <img src="images/new-bathroom/low/Project-05-bathroom-01-image-01.webp"
-            alt="Bathroom renovation completed by A&amp;G Renovations in Myatt's Fields, London" class="gal-img" loading="lazy"
-            decoding="async" width="600" height="800">
+            alt="Bathroom renovation completed by A&amp;G Renovations in Myatt's Fields, London" class="gal-img"
+            loading="lazy" decoding="async" width="600" height="800">
           <div class="gal-overlay"><span>View Project</span></div>
-        
+
           <div class="gal-place">Myatt's Fields</div>
         </div>
 
@@ -1842,11 +2027,10 @@
           data-set="images/new-bathroom/full/Project-06-bathroom-01-image-01.webp,images/new-bathroom/full/Project-06-bathroom-01-image-02.webp,images/new-bathroom/full/Project-06-bathroom-02-image-01.webp,images/new-bathroom/full/Project-06-bathroom-02-image-02.webp,images/new-bathroom/full/Project-06-bathroom-03-image-01.webp,images/new-bathroom/full/Project-06-bathroom-03-image-02.webp"
           data-label="Bathroom renovation in Hounslow">
           <img src="images/new-bathroom/low/Project-06-bathroom-01-image-01.webp"
-            alt="Bathroom renovation completed by A&amp;G Renovations in Hounslow, London" class="gal-img" loading="lazy"
-            decoding="async" width="600" height="800">
-          <div class="gal-count">6 photos</div>
+            alt="Bathroom renovation completed by A&amp;G Renovations in Hounslow, London" class="gal-img"
+            loading="lazy" decoding="async" width="600" height="800">
           <div class="gal-overlay"><span>View Project</span></div>
-        
+
           <div class="gal-place">Hounslow</div>
         </div>
 
@@ -1854,11 +2038,10 @@
           data-set="images/new-bathroom/full/Project-07-bathroom-01-image-01.webp,images/new-bathroom/full/Project-07-bathroom-01-image-02.webp"
           data-label="Bathroom renovation in Walworth">
           <img src="images/new-bathroom/low/Project-07-bathroom-01-image-01.webp"
-            alt="Bathroom renovation completed by A&amp;G Renovations in Walworth, London" class="gal-img" loading="lazy"
-            decoding="async" width="800" height="600">
-          <div class="gal-count">2 photos</div>
+            alt="Bathroom renovation completed by A&amp;G Renovations in Walworth, London" class="gal-img"
+            loading="lazy" decoding="async" width="800" height="600">
           <div class="gal-overlay"><span>View Project</span></div>
-        
+
           <div class="gal-place">Walworth</div>
         </div>
 
@@ -1868,9 +2051,8 @@
           <img src="images/new-bathroom/low/Project-08-bathroom-01-image-01.webp"
             alt="Bathroom renovation completed by A&amp;G Renovations in Poplar, London" class="gal-img" loading="lazy"
             decoding="async" width="600" height="800">
-          <div class="gal-count">5 photos</div>
           <div class="gal-overlay"><span>View Project</span></div>
-        
+
           <div class="gal-place">Poplar</div>
         </div>
 
@@ -1880,9 +2062,8 @@
           <img src="images/new-bathroom/low/Project-09-bathroom-01-image-01.webp"
             alt="Bathroom renovation completed by A&amp;G Renovations in Croydon, London" class="gal-img" loading="lazy"
             decoding="async" width="600" height="800">
-          <div class="gal-count">2 photos</div>
           <div class="gal-overlay"><span>View Project</span></div>
-        
+
           <div class="gal-place">Croydon</div>
         </div>
       </div>
@@ -2421,8 +2602,13 @@
       letter-spacing: 1px;
     }
 
-    #tsm-section .tsm-stars-google { color: #fbbc04; }
-    #tsm-section .tsm-stars-trustpilot { color: #00b67a; }
+    #tsm-section .tsm-stars-google {
+      color: #fbbc04;
+    }
+
+    #tsm-section .tsm-stars-trustpilot {
+      color: #00b67a;
+    }
 
     #tsm-section .tsm-rating-label {
       font-size: 17px;
@@ -2442,7 +2628,9 @@
       margin-top: 12px;
     }
 
-    #tsm-section .tsm-rating-box:hover .tsm-rating-link { opacity: 1; }
+    #tsm-section .tsm-rating-box:hover .tsm-rating-link {
+      opacity: 1;
+    }
 
     #tsm-lightbox {
       position: fixed;
@@ -2670,7 +2858,8 @@
                   d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
               </svg>
             </div>
-            <p class="tsm-review-text">&ldquo;From the first consultation with Andrius, where he took the time to understand exactly what we
+            <p class="tsm-review-text">&ldquo;From the first consultation with Andrius, where he took the time to
+              understand exactly what we
               envisioned, to the completion of the project, I was confident we had made the perfect choice for our
               bathroom refurbishment. The entire team was exceptional. The result speaks for itself, the final
               finish is nothing short of magnificent.&rdquo;</p>
@@ -2751,7 +2940,8 @@
                   d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
               </svg>
             </div>
-            <p class="tsm-review-text">&ldquo;We recently used Andrius and the team to install a new bathroom upstairs and a shower room downstairs,
+            <p class="tsm-review-text">&ldquo;We recently used Andrius and the team to install a new bathroom upstairs
+              and a shower room downstairs,
               and we're very pleased with the result. It was quite a challenging project in an old Victorian
               terrace, but the team were flexible, practical and committed to doing things properly rather than
               taking shortcuts. Our installer, Istvan, was particularly excellent.&rdquo;</p>
@@ -2884,10 +3074,13 @@
           target="_blank" rel="noopener noreferrer">
           <div class="tsm-rating-logo">
             <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-              <path fill="#4285F4" d="M23.52 12.27c0-.85-.08-1.67-.22-2.45H12v4.64h6.46a5.52 5.52 0 0 1-2.4 3.62v3.01h3.88c2.27-2.09 3.58-5.17 3.58-8.82z"/>
-              <path fill="#34A853" d="M12 24c3.24 0 5.96-1.08 7.94-2.91l-3.88-3.01c-1.08.72-2.45 1.15-4.06 1.15-3.12 0-5.77-2.11-6.71-4.95H1.28v3.11A12 12 0 0 0 12 24z"/>
-              <path fill="#FBBC05" d="M5.29 14.28a7.2 7.2 0 0 1 0-4.56V6.61H1.28a12 12 0 0 0 0 10.78l4.01-3.11z"/>
-              <path fill="#EA4335" d="M12 4.75c1.76 0 3.34.61 4.59 1.8l3.44-3.44C17.96 1.19 15.24 0 12 0A12 12 0 0 0 1.28 6.61l4.01 3.11C6.23 6.86 8.88 4.75 12 4.75z"/>
+              <path fill="#4285F4"
+                d="M23.52 12.27c0-.85-.08-1.67-.22-2.45H12v4.64h6.46a5.52 5.52 0 0 1-2.4 3.62v3.01h3.88c2.27-2.09 3.58-5.17 3.58-8.82z" />
+              <path fill="#34A853"
+                d="M12 24c3.24 0 5.96-1.08 7.94-2.91l-3.88-3.01c-1.08.72-2.45 1.15-4.06 1.15-3.12 0-5.77-2.11-6.71-4.95H1.28v3.11A12 12 0 0 0 12 24z" />
+              <path fill="#FBBC05" d="M5.29 14.28a7.2 7.2 0 0 1 0-4.56V6.61H1.28a12 12 0 0 0 0 10.78l4.01-3.11z" />
+              <path fill="#EA4335"
+                d="M12 4.75c1.76 0 3.34.61 4.59 1.8l3.44-3.44C17.96 1.19 15.24 0 12 0A12 12 0 0 0 1.28 6.61l4.01 3.11C6.23 6.86 8.88 4.75 12 4.75z" />
             </svg>
             <span class="tsm-wordmark">Google</span>
           </div>
@@ -2900,7 +3093,8 @@
           rel="noopener noreferrer">
           <div class="tsm-rating-logo">
             <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-              <path fill="#00b67a" d="M12 0l3.09 8.26H24l-7.2 5.11L19.54 24 12 18.4 4.46 24l2.74-10.63L0 8.26h8.91L12 0z"/>
+              <path fill="#00b67a"
+                d="M12 0l3.09 8.26H24l-7.2 5.11L19.54 24 12 18.4 4.46 24l2.74-10.63L0 8.26h8.91L12 0z" />
             </svg>
             <span class="tsm-wordmark">Trustpilot</span>
           </div>
@@ -3174,7 +3368,7 @@
               WhatsApp group and keeps you updated throughout.</p>
           </div>
         </div>
-        <div class="flex gap-8 py-8 relative">
+        <div class="flex gap-8 py-8 relative border-b border-[#e0ded4]">
           <div
             class="w-[68px] h-[68px] rounded-full bg-white text-[#2d6a4f] flex items-center justify-center text-[34px] font-semibold flex-shrink-0 relative z-10 shadow-[0_0_0_6px_#faf8f4,0_4px_12px_rgba(0,0,0,0.06)]">
             5</div>
@@ -3184,6 +3378,16 @@
             <p class="text-[22px] text-[#47524d] leading-relaxed">Final quality checks are completed and all waste is
               removed before handover. Your 12-month labour warranty begins from day one of completion. If anything
               needs attention in the first year, we're back promptly, at no cost to you.</p>
+          </div>
+        </div>
+        <div class="flex gap-8 py-8 relative">
+          <div
+            class="w-[68px] h-[68px] rounded-full bg-white text-[#2d6a4f] flex items-center justify-center text-[34px] font-semibold flex-shrink-0 relative z-10 shadow-[0_0_0_6px_#faf8f4,0_4px_12px_rgba(0,0,0,0.06)]">
+            6</div>
+          <div class="pt-4">
+            <h3 class="text-[24px] font-semibold mb-2 text-[#1c2b26]">Your 6-Month Inspection Visit</h3>
+            <p class="text-[22px] text-[#47524d] leading-relaxed">Six months after completion, we contact you to book an
+              inspection visit, to check your bathroom is exactly as it should be.</p>
           </div>
         </div>
       </div>
@@ -3283,9 +3487,9 @@
           class="bg-[#faf8f4] rounded-xl p-6 text-center border border-[#e0ded4] transition-all hover:border-[#2d6a4f] hover:-translate-y-0.5 hover:bg-white">
           <img src="images/optimized/labour-warranty.webp" width="160" height="200" loading="lazy" decoding="async" alt="12-Month Labour Warranty Logo"
             class="h-30 mx-auto mb-4 object-contain">
-          <div class="font-bold text-[21px] text-[#1c2b26] mb-1.5">12-Month Labour Warranty</div>
+          <div class="font-bold text-[21px] text-[#1c2b26] mb-1.5">12-Month Labour Guarantee</div>
           <div class="text-[20px] text-[#6f7a74] leading-snug">All workmanship guaranteed for one full year. If
-            anything falls short, we return and fix it</div>
+            anything falls short, we return and fix it. We also contact you at six months to book an inspection visit.</div>
         </div>
       </div>
     </div>
@@ -3441,7 +3645,7 @@
                 class="text-[#2d6a4f] font-bold flex-shrink-0 mt-0.5">✓</span>One dedicated project manager from
               proposal to handover</li>
             <li class="flex items-start gap-2.5 text-[22px] text-[#47524d] font-medium"><span
-                class="text-[#2d6a4f] font-bold flex-shrink-0 mt-0.5">✓</span>12-month labour guarantee on all work as
+                class="text-[#2d6a4f] font-bold flex-shrink-0 mt-0.5">✓</span>12-month labour guarantee and a 6-month inspection visit as
               standard</li>
             <li class="flex items-start gap-2.5 text-[22px] text-[#47524d] font-medium"><span
                 class="text-[#2d6a4f] font-bold flex-shrink-0 mt-0.5">✓</span>Backed by &pound;5M public liability
@@ -3699,8 +3903,7 @@
 
                 <!-- Honeypot. Hidden from people, irresistible to bots.
                      Any submission with this filled is silently discarded. -->
-                <div style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden"
-                  aria-hidden="true">
+                <div style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden" aria-hidden="true">
                   <label for="ag-company">Company</label>
                   <input type="text" id="ag-company" name="company" tabindex="-1" autocomplete="off">
                 </div>
@@ -3827,6 +4030,18 @@
         <details class="bg-white rounded-xl border border-[#e0ded4] overflow-hidden group">
           <summary
             class="flex items-center justify-between p-6 cursor-pointer list-none font-semibold text-[#1c2b26] text-[26px] hover:text-[#2d6a4f] transition-colors">
+            Do you come back after the job is finished?
+            <span
+              class="text-[#2d6a4f] text-[26px] font-light flex-shrink-0 ml-4 transition-transform group-open:rotate-45">+</span>
+          </summary>
+          <div class="px-6 pb-6 text-[24px] text-[#47524d] leading-relaxed border-t border-[#e0ded4] pt-4">
+            Yes. Six months after completion, we contact you to book an inspection visit, to check everything is as it should be. It&#x27;s included on every project, alongside your 12-month labour guarantee.
+          </div>
+        </details>
+
+        <details class="bg-white rounded-xl border border-[#e0ded4] overflow-hidden group">
+          <summary
+            class="flex items-center justify-between p-6 cursor-pointer list-none font-semibold text-[#1c2b26] text-[26px] hover:text-[#2d6a4f] transition-colors">
             Do you use subcontractors or your own team?
             <span
               class="text-[#2d6a4f] text-[26px] font-light flex-shrink-0 ml-4 transition-transform group-open:rotate-45">+</span>
@@ -3893,7 +4108,8 @@
 
   <!-- FINAL CTA -->
   <section class="bg-[#24483a] py-28 text-center relative overflow-hidden">
-    <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(149,213,178,0.07)_0%,transparent_70%)]"></div>
+    <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(149,213,178,0.07)_0%,transparent_70%)]">
+    </div>
     <div class="max-w-[1120px] mx-auto px-6 relative z-10">
       <h2 class="text-white max-w-[660px] mx-auto mb-4 font-normal italic" style="font-size:clamp(40px, 5vw, 64px)">
         &ldquo;Do It Once. Do It Right.&rdquo;</h2>
@@ -3908,7 +4124,6 @@
           020 3621 8527</a>
       </div>
       <div class="flex justify-center gap-10 flex-wrap mb-14 text-[22px] text-white/45">
-        <div class="flex items-center gap-2"><span>📞</span><strong class="text-white/85">020 3621 8527</strong></div>
         <div class="flex items-center gap-2"><span>✉️</span><strong
             class="text-white/85">sales@ag-renovations.co.uk</strong></div>
         <div class="flex items-center gap-2"><span>📍</span><strong class="text-white/85">31 Castle Avenue, London RM13
@@ -3938,35 +4153,10 @@
 
   <!-- ── SCRIPT (replace the existing agSubmitForm script) ─── -->
   <script>
-    // The form posts to two endpoints at once, each on its own: Zapier (which
-    // stays) and the app's intakeWebEnquiry function, alongside it. An endpoint
-    // that isn't an https:// address (empty, or the placeholder) is skipped.
-    // STAGING: empty. Staging must never reach the live Zap, because the live
-    // Zap creates real enquiries for the office. Production sets it to the
-    // live Zap's catch hook.
-    const ZAPIER_ENDPOINT = '';
-    // Live address of the app's intakeWebEnquiry function: replace before going live.
-    // PLACEHOLDER: until it's replaced, it's skipped.
-    const INTAKE_ENDPOINT = 'REPLACE_WITH_LIVE_intakeWebEnquiry_URL';
-
-    // Ad tracking for this visit: utm_* and gclid from the page address.
-    // The first non-empty value seen in the visit wins and is kept in
-    // sessionStorage, so it survives in-page navigation before the form is sent.
-    const AG_TRACKING_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'gclid'];
-    const AG_TRACKING = (function () {
-      var stored = {};
-      try { stored = JSON.parse(sessionStorage.getItem('ag_tracking') || '{}') || {}; } catch (e) { stored = {}; }
-      var params = null;
-      try { params = new URLSearchParams(window.location.search); } catch (e) { params = null; }
-      var out = {};
-      AG_TRACKING_KEYS.forEach(function (k) {
-        var kept = typeof stored[k] === 'string' ? stored[k] : '';
-        var fromUrl = params ? (params.get(k) || '').trim().slice(0, 200) : '';
-        out[k] = kept || fromUrl;
-      });
-      try { sessionStorage.setItem('ag_tracking', JSON.stringify(out)); } catch (e) { /* storage blocked */ }
-      return out;
-    })();
+    /* Live lead endpoint. If this ever changes, the form silently stops
+       delivering and the Ads conversion stops firing with it (by design:
+       the conversion only fires on a confirmed 2xx from this URL). */
+    const AG_WEBHOOK_URL = ''; // STAGING: live Zapier hook removed so test enquiries never reach the office.
 
     async function agSubmitForm() {
       const btn = document.getElementById('ag-submit');
@@ -4009,58 +4199,44 @@
       btn.disabled = true;
       label.textContent = 'Sending…';
 
-      // The same fields to both: the form, the ad tracking and the honeypot.
-      const fields = Object.assign({
-        full_name, email, phone, address, city, post_code, message,
-        lead_source: 'Google Ads Landing Page',
-        project_type: 'Bathroom Renovation',
-        company: document.getElementById('ag-company').value
-      }, AG_TRACKING);
-
-      // The first confirmed delivery (a 2xx from either endpoint) shows the
-      // success message and fires the conversion, exactly once. The other
-      // request carries on regardless (keepalive, so it still completes if the
-      // person leaves the page).
       var delivered = false;
-      function onDelivered() {
-        if (delivered) return;
-        delivered = true;
-        if (typeof gtag !== 'undefined') {
-          gtag('event', 'conversion', {
-            'send_to': 'AW-17907613995/rTgGCKThs7gcEKuCgttC',
-            'value': 1.0,
-            'currency': 'GBP'
-          });
-          gtag('event', 'generate_lead');
-        }
-        document.getElementById('ag-form').style.display = 'none';
-        document.getElementById('ag-success').classList.add('agf-visible');
-        document.getElementById('enquiry').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      try {
+        const res = await fetch(AG_WEBHOOK_URL, {
+          method: 'POST',
+          body: new URLSearchParams({
+            full_name, email, phone, address, city, post_code, message,
+            lead_source: 'Google Ads Landing Page',
+            project_type: 'Bathroom Renovation'
+          })
+        });
+        delivered = res.ok;
+      } catch (err) {
+        console.warn('Zapier webhook failed:', err);
+        delivered = false;
       }
 
-      // In parallel and independent: a slow or failed call to one never
-      // blocks or cancels the other. URLSearchParams body =
-      // application/x-www-form-urlencoded (a CORS "simple" request, no
-      // preflight, no credentials).
-      const endpoints = [ZAPIER_ENDPOINT, INTAKE_ENDPOINT].filter(function (url) { return /^https:\/\//.test(url); });
-      const results = await Promise.allSettled(endpoints.map(function (url) {
-        return fetch(url, { method: 'POST', body: new URLSearchParams(fields), keepalive: true }).then(function (res) {
-          if (!res.ok) throw new Error(url + ' answered ' + res.status);
-          onDelivered();
-        });
-      }));
-      results.forEach(function (r) {
-        if (r.status === 'rejected') console.warn('Enquiry endpoint failed:', r.reason);
-      });
-
-      // Only if both failed (or none is set): we must not report a lead that
-      // does not exist, and the person must not be told everything is fine.
+      // The conversion fires ONLY on a confirmed delivery. If the Zap is off or
+      // the request fails, we must not report a lead that does not exist, and
+      // the person must not be told everything is fine.
       if (!delivered) {
-        showError(
+        return showError(
           'Sorry, we could not send your enquiry just now. Please call us on 020 3621 8527 ' +
           'and we will book your free site visit straight away.'
         );
       }
+
+      if (typeof gtag !== 'undefined') {
+        gtag('event', 'conversion', {
+          'send_to': 'AW-17907613995/rTgGCKThs7gcEKuCgttC',
+          'value': 1.0,
+          'currency': 'GBP'
+        });
+        gtag('event', 'generate_lead');
+      }
+
+      document.getElementById('ag-form').style.display = 'none';
+      document.getElementById('ag-success').classList.add('agf-visible');
+      document.getElementById('enquiry').scrollIntoView({ behavior: 'smooth', block: 'start' });
     }
   </script>
   <!-- ── END SCRIPT ─────────────────────────────────────────────── -->
@@ -4073,9 +4249,6 @@
       });
     });
   </script>
-  <!-- ==========================================================================
-       STAGING: phone-click conversion DISABLED. Restore for production.
-
   <script>
     document.addEventListener('click', function (e) {
       if (window.location.href.includes('bathroom.ag-renovations.co.uk') && e.target.closest('[href^="tel:"]')) {
@@ -4083,8 +4256,6 @@
       }
     });
   </script>
-
-       ========================================================================== -->
 </body>
 
 </html>
